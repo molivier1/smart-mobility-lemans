@@ -974,3 +974,4 @@ snapshot_ts,route_id,n_trips_observed,n_stop_updates,n_skipped,avg_delay_s,max_d
 1798143435,T1,17,408,0,-26.3,135
 1798143435,T2,14,252,0,-25.6,49
 1798143435,T3,12,168,0,-36.0,64
+1798158647,T1,1,24,0,-32.8,41
